@@ -1,0 +1,13 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa;
+}
+
+h1 {
+  font-weight: 700;
+  color: #212529;
+}
+
+footer p {
+  margin: 0;
+}
